@@ -1,4 +1,4 @@
-# [Feature] Search Admission by Dropdown
+# [Feature] Search Program
 
 ## User Flow
 ผู้ใช้งานระบบทำการเลือกข้อมูลต่างๆของแผนการศึกษาที่ต้องการแล้วระบบจะทำการ query แผนการศึกษาตามข้อมูลข้างต้นมาแสดงผล ดังนี้
@@ -58,7 +58,7 @@
 }
 ```
 
-### Collection Name -> results
+### Collection Name -> program
 * เก็บข้อมูลแผนการศึกษา
 
 - Schema
